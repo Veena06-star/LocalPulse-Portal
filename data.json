@@ -1,0 +1,246 @@
+{
+  "users": [
+    {
+      "username": "vendor",
+      "password": "1234",
+      "role": "vendor",
+      "displayName": "LocalPulse Vendor Admin"
+    }
+  ],
+  "shops": [
+    {
+      "id": "shop-1",
+      "name": "Bean Brew Roasters",
+      "category": "Cafes & Dining",
+      "locality": "Bannerughatta Road",
+      "status": "Open Now",
+      "hours": "08:00 AM - 10:30 PM",
+      "phone": "+91 98450 11223",
+      "offerTitle": "20% Off Combos & Beverages",
+      "discount": 20,
+      "validUntil": "31 Dec 2026",
+      "claims": 18,
+      "image": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=600&q=80",
+      "products": [
+        {
+          "id": "p-101",
+          "name": "Filter Kaapi Flask",
+          "price": 140,
+          "inStock": true,
+          "tag": "Bestseller",
+          "image": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=400&q=80"
+        },
+        {
+          "id": "p-102",
+          "name": "Cold Brew Hazelnut",
+          "price": 190,
+          "inStock": false,
+          "tag": "Popular",
+          "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&q=80"
+        },
+        {
+          "id": "p-103",
+          "name": "Masala Paneer Puff",
+          "price": 95,
+          "inStock": true,
+          "tag": "Fresh Batch",
+          "image": "https://images.unsplash.com/photo-1608198093002-ad4e005484ec?w=400&q=80"
+        }
+      ],
+      "reviews": [
+        {
+          "id": "r-1",
+          "author": "Ananya R.",
+          "rating": 5,
+          "comment": "Fresh filter coffee and super quick pickup.",
+          "date": "15 Dec 2026"
+        }
+      ]
+    },
+    {
+      "id": "shop-2",
+      "name": "Urban Fit Studio",
+      "category": "Fitness & Wellness",
+      "locality": "Jayanagar",
+      "status": "Open Now",
+      "hours": "06:00 AM - 09:30 PM",
+      "phone": "+91 98451 22334",
+      "offerTitle": "50% Off Monthly Trial Pass",
+      "discount": 50,
+      "validUntil": "15 Jan 2027",
+      "claims": 12,
+      "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600&q=80",
+      "products": [
+        {
+          "id": "p-201",
+          "name": "7-Day Strength & Cardio Pass",
+          "price": 699,
+          "inStock": true,
+          "tag": "New Offer",
+          "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=400&q=80"
+        },
+        {
+          "id": "p-202",
+          "name": "Morning Yoga Batch (1 Month)",
+          "price": 1499,
+          "inStock": true,
+          "tag": "Limited Seats",
+          "image": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=400&q=80"
+        }
+      ],
+      "reviews": [
+        {
+          "id": "r-2",
+          "author": "Karthik M.",
+          "rating": 4,
+          "comment": "Clean equipment and helpful morning trainers.",
+          "date": "12 Dec 2026"
+        }
+      ]
+    },
+    {
+      "id": "shop-3",
+      "name": "StyleHub Handlooms",
+      "category": "Retail",
+      "locality": "Koramangala",
+      "status": "Closing Soon",
+      "hours": "10:30 AM - 09:00 PM",
+      "phone": "+91 98452 33445",
+      "offerTitle": "Flat 30% Off Festive & Daily Wear",
+      "discount": 30,
+      "validUntil": "10 Jan 2027",
+      "claims": 24,
+      "image": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=600&q=80",
+      "products": [
+        {
+          "id": "p-301",
+          "name": "Handwoven Cotton Kurti",
+          "price": 1150,
+          "inStock": true,
+          "tag": "30% Off",
+          "image": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=400&q=80"
+        },
+        {
+          "id": "p-302",
+          "name": "Linen Everyday Shirt",
+          "price": 1390,
+          "inStock": true,
+          "tag": "Trending",
+          "image": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=400&q=80"
+        }
+      ],
+      "reviews": []
+    },
+    {
+      "id": "shop-4",
+      "name": "QuickFix Laptop & Mobile Care",
+      "category": "Services",
+      "locality": "Indiranagar",
+      "status": "Open Now",
+      "hours": "09:30 AM - 08:30 PM",
+      "phone": "+91 98453 44556",
+      "offerTitle": "15% Off Diagnostics & Servicing",
+      "discount": 15,
+      "validUntil": "31 Dec 2026",
+      "claims": 10,
+      "image": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=600&q=80",
+      "products": [
+        {
+          "id": "p-401",
+          "name": "Laptop Thermal Paste & Fan Clean",
+          "price": 799,
+          "inStock": true,
+          "tag": "Same Day",
+          "image": "https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?w=400&q=80"
+        },
+        {
+          "id": "p-402",
+          "name": "SSD Health & OS Tune-Up",
+          "price": 899,
+          "inStock": false,
+          "tag": "Warranty",
+          "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400&q=80"
+        }
+      ],
+      "reviews": []
+    },
+    {
+      "id": "shop-5",
+      "name": "Malgudi Organic Provisions",
+      "category": "Groceries & Essentials",
+      "locality": "Malleshwaram",
+      "status": "Open Now",
+      "hours": "07:30 AM - 09:30 PM",
+      "phone": "+91 98454 55667",
+      "offerTitle": "15% Off Cold-Pressed Oils & Millets",
+      "discount": 15,
+      "validUntil": "20 Jan 2027",
+      "claims": 16,
+      "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?w=600&q=80",
+      "products": [
+        {
+          "id": "p-501",
+          "name": "Wood-Pressed Groundnut Oil (1L)",
+          "price": 320,
+          "inStock": true,
+          "tag": "Farm Fresh",
+          "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=400&q=80"
+        },
+        {
+          "id": "p-502",
+          "name": "Wild Forest Honey (500g)",
+          "price": 410,
+          "inStock": true,
+          "tag": "Pure",
+          "image": "https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=400&q=80"
+        }
+      ],
+      "reviews": []
+    },
+    {
+      "id": "shop-6",
+      "name": "Chapter One Book & Stationery",
+      "category": "Books & Stationery",
+      "locality": "HSR Layout",
+      "status": "Closed",
+      "hours": "10:00 AM - 08:00 PM",
+      "phone": "+91 98455 66778",
+      "offerTitle": "25% Off Exam Prep & Art Kits",
+      "discount": 25,
+      "validUntil": "25 Jan 2027",
+      "claims": 9,
+      "image": "https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=600&q=80",
+      "products": [
+        {
+          "id": "p-601",
+          "name": "Hardbound Dotted Lab Notebook",
+          "price": 220,
+          "inStock": true,
+          "tag": "Student Pick",
+          "image": "https://images.unsplash.com/photo-1531346878377-a5be20888e57?w=400&q=80"
+        },
+        {
+          "id": "p-602",
+          "name": "Fine Liner Sketch Pen Set (12 pcs)",
+          "price": 350,
+          "inStock": true,
+          "tag": "25% Off",
+          "image": "https://images.unsplash.com/photo-1513542789411-b6a5d4f31634?w=400&q=80"
+        }
+      ],
+      "reviews": []
+    }
+  ],
+  "vouchers": [
+    {
+      "id": "v-seed-1",
+      "shopId": "shop-1",
+      "shopName": "Bean Brew Roasters",
+      "item": "Filter Kaapi Flask",
+      "discount": 20,
+      "voucherCode": "LP-A8K2M9",
+      "status": "Redeemed",
+      "claimedAt": "2026-12-16T10:15:00.000Z"
+    }
+  ]
+}
